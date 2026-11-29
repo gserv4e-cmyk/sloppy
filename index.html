@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MediShop — Everyday care</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><div class="nav wrap">
+ <a class="brand" href="#"><span class="logo">✚</span><span>Medi<span class="brand-accent">Shop</span></span></a>
+ <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#help">Help</a></nav>
+ <button class="cart-jump" id="cartJump">Basket <span id="cartCount">0</span></button>
+</div></header>
+<main class="wrap">
+ <section class="hero">
+  <div class="hero-copy"><span class="eyebrow">YOUR EVERYDAY CARE</span><h1>Wellness,<br>made simple.</h1>
+   <p>Thoughtful essentials for your everyday health and home.</p><a href="#shop" class="primary-link">Explore products ↗</a></div>
+  <div class="hero-photo"><div class="hero-overlay"><h2>Care that feels easy</h2><p>A better way to browse essentials.</p></div></div>
+ </section>
+ <div class="trust-row"><div>✓ Carefully selected essentials</div><div>✓ Staff-reviewed requests</div><div>✓ Support when you need it</div></div>
+ <section id="shop" class="shop-section"><div class="section-heading"><div><span class="eyebrow green">THE STORE</span><h2>Everyday essentials</h2><p>Browse wellness, first aid and personal care.</p></div>
+ <div class="filters"><input id="search" placeholder="Search products..." aria-label="Search products"><select id="category" aria-label="Category"><option value="">All categories</option></select></div></div>
+ <div id="products" class="product-grid"></div></section>
+ <section id="cart" class="cart-section"><div class="cart-box"><h2>Your basket</h2><div id="cartItems" class="cart-items">Your basket is empty.</div>
+ <div class="total"><span>Subtotal</span><strong id="total">$0.00</strong></div>
+ <form id="orderForm" class="order-form"><input id="customerName" placeholder="Your name" required><input id="contact" placeholder="Contact (email or phone)" required><button class="button" type="submit">Send request for review</button></form>
+ <p class="note">This demo sends a request for staff review, not a purchase or prescription. A qualified pharmacy team must review requests before fulfilment.</p><p id="status" role="status"></p></div></section>
+ <section id="about" class="about"><h2>About MediShop</h2><p>A storefront starter template. Add pharmacy licensing details, professional review, privacy controls and local compliance before launch.</p></section>
+</main>
+<footer id="help"><div class="wrap footer-content"><div><strong>MediShop ✚</strong><p>Everyday care, thoughtfully presented.</p></div><p>Not medical advice. Consult a licensed healthcare professional for medication questions.</p></div></footer>
+<script src="script.js"></script>
+</body></html>
